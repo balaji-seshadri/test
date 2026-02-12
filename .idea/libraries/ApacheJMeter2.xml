@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ApacheJMeter2">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/bin/ApacheJMeter.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

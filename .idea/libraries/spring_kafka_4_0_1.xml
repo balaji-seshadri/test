@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="spring-kafka-4.0.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../IdeaProjects/Kafka/KAFKA-CONSUMER/src/main/spring-kafka-4.0.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

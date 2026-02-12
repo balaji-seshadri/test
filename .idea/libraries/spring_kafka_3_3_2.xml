@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="spring-kafka-3.3.2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Kafka-main/KAFKA-CONSUMER/src/main/spring-kafka-3.3.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

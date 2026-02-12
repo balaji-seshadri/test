@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ant-jmeter-1.1.2">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/extras/ant-jmeter-1.1.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

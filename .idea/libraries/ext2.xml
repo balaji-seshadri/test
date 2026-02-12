@@ -1,0 +1,23 @@
+<component name="libraryTable">
+  <library name="ext2">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_jdbc.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_junit.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_http.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_core.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_bolt.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_jms.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_ftp.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_java.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_mail.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_tcp.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_components.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_native.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_functions.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_mongodb.jar!/" />
+      <root url="jar://$USER_HOME$/IdeaProjects/Microservices-Tutorial-Series/Microservices-Tutorial-Series/apache-jmeter-5.5/apache-jmeter-5.5/lib/ext/ApacheJMeter_ldap.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
